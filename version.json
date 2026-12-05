@@ -1,12 +1,12 @@
 {
-  "versionCode": 30,
-  "versionName": "2.0.10",
+  "versionCode": 32,
+  "versionName": "2.0.12",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "changelog": "璃瞳 LumiIris v2.0.10 测试版\n• 彻底修好小图/低像素眼珠原图在高清导出时“写像素报错导致 PNG 和 PDF 双双导不出”的疑难 bug（之前提示 IllegalStateException / Bitmap.setPixels / null / Current page not finished! 均已解决）\n• 新增 PDF 导出内存分档保护：遇到百张以上不同花色眼珠同时排版时，若设备内存紧张会自动温和降低 PDF 内部图像精细度重试，确保稳定生成不崩（物理毫米尺寸与清晰版面完全不变）\n• 顺手加固试戴手涂蒙版与 CMYK 校色写入保护，避免新系统上出现只读图片写入异常",
-  "apkUrl": "https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.0.10/LumiIris-v2.0.10.apk",
-  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.0.10/LumiIris-v2.0.10.apk",
-  "sha256": "7efe2fce247a66add6da1ae98aed1cd35368e12ee07875a079992c2034263d60",
-  "fileSizeBytes": 119624636,
-  "publishedAt": "2026-11-26T09:56:30+08:00"
+  "changelog": "璃瞳 LumiIris v2.0.12 测试版（R8 瘦身重构预览）\n• 【PNG 多图自动拆分与配对重构】新增外围洪水填充保护眼球内部白高光不被拆裂、严控边缘零星碎块误并、清理离群大小差异并补全漏配眼珠；多图弹窗补充未自动配对数量提示\n• 【安装包大幅瘦身 78.7%】启用 R8 代码压缩与资源裁剪、剔除未使用的图标库及 x86 模拟器架构，安装包从 114.1 MB 降至 24.27 MB（与 v2.0.11 签名完全一致，可直接覆盖升级测试）\n• 【排版效率全面增强】新增顶部 20 步撤销/重做、多页整套一键批量导出 PNG 到相册、50mm 实寸防缩印打印校验尺，以及衍生弹窗「同款多尺寸」快速混排\n• 【国内更新加速与空间管理】GitHub 更新通道优先走 jsDelivr CDN 并保留多级回退；App 启动自动清理过期旧缓存；设置页新增空间占用分类统计、一键清缓存及已保存工程重命名/删除",
+  "apkUrl": "https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.0.12/LumiIris-v2.0.12.apk",
+  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.0.12/LumiIris-v2.0.12.apk",
+  "sha256": "9381d40e37941ca1a4f05f726060100eb1c08e41ff0e61222d5e077b8b769423",
+  "fileSizeBytes": 25448282,
+  "publishedAt": "2026-12-06T01:12:00+08:00"
 }
