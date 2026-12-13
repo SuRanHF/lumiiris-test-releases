@@ -1,12 +1,12 @@
 {
-  "versionCode": 40,
-  "versionName": "2.1.7",
+  "versionCode": 41,
+  "versionName": "2.1.8",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "changelog": "璃瞳 LumiIris v2.1.7 测试版（新增 1 2 3 4 编号快速调序板 + 彻底修复整款拖拽劈裂问题）\n• 【新增 1 2 3 4 编号快速调序板】点击画布左上角「123序」或分组面板「123 调序」即可直达 4 列缩略图编号面板（支持「按分组」与「按全部款式」切换）：\n  - 点选互换（默认）：点一下 1、再点一下 3，瞬间变成 3 2 1 4，零拖拽难度\n  - 点选插队：先点目标卡片再点落点，顺移插队\n  - 依次点排：按你想要的新顺序依次点 3 → 2 → 1 → 4，卡片实时打上「新1 / 新2 / 新3 / 新4」角标，1 秒重排整批\n  - 配备置顶、前移/后移、一键反转与重置，确认后立刻按新序整齐重排 A4 画布、色卡与批量出图（支持撤销/重做）\n• 【彻底修复画布「整款」拖拽两大 Bug】\n  - 修复「整款 + 插队」拖到目标款上时把目标款从中间劈成两半的 Bug（现在向后拖自动落目标整款之后，向前拖自动落目标整款之前，绝不劈裂）\n  - 整款实时预览现已高亮全部落位虚线框，并在浮起胶囊右上角显示 ×2 / ×3 份数徽标",
-  "apkUrl": "https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.7/LumiIris-v2.1.7.apk",
-  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.7/LumiIris-v2.1.7.apk",
-  "sha256": "4dda7d8fdda74be68768c44a2ca6eb0c4d9095b4e1f6dc5dacd28f56ca763c95",
-  "fileSizeBytes": 25939802,
-  "publishedAt": "2026-12-14T02:06:00+08:00"
+  "changelog": "璃瞳 LumiIris v2.1.8 测试版（导入自动分组与颜色分组 1:1 对齐 PC EXE）\n• 【修复导入自动分组炸成 32 组】对齐 PC 端设计组优先级（importGroupId 优先于 psdGroupId），单张多对大图自动拆分后的所有对眼共用同一组标记，不再把 1 份导入拆碎成 32 组；同时多图连续导入现改为单次原子批量入队（单次撤销 + 单次重排）\n• 【拆分时自动识别外环同色系并紧邻重排】1:1 移植 PC 外环虹膜 LAB/HSV 颜色指纹算法（EyeAutoSplitAnalyzer），拆图时自动识别纵向 2×2（素眼+桃心同色变体）与横向相邻同色对，把同色系自动挪到一起并直接打好「色组 1 / 色组 2…」色标与颜色代码\n• 【排版引擎颜色分组 1:1 对齐 PC EXE】\n  - 新增同色系跨组自动并组（同直径下，避免拆散已成团的色组）\n  - 分区色块 / 上下分区模式下，同色系紧贴排布、不同色系之间自动留出清晰色系宽过道（同时支持按列成簇与按行成簇）\n  - 混排模式新增按「色组 + 直径」聚合交错入队，同色款自动排在一起\n• 【分组面板新增手动同色组管理】支持「绑同色组」多选绑定任意款式为同色组，点击色标胶囊可「仅解绑此款」或「拆开整个色组」，删除眼珠/分组时自动清理落单的孤立色组",
+  "apkUrl": "https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.8/LumiIris-v2.1.8.apk",
+  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.8/LumiIris-v2.1.8.apk",
+  "sha256": "f5e4c254a6ae726134d1a26a1f60dc7eb2ebcac9b2e825299a4a72a580c7b01e",
+  "fileSizeBytes": 25972570,
+  "publishedAt": "2026-12-14T05:22:00+08:00"
 }
