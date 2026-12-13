@@ -1,12 +1,12 @@
 {
-  "versionCode": 38,
-  "versionName": "2.1.5",
+  "versionCode": 39,
+  "versionName": "2.1.6",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "changelog": "璃瞳 LumiIris v2.1.5 测试版（画板长按拖拽互换/插队调序 + 全四版 1 键排好单行精调）\n• 【新增画板长按拖拽快速调序】在画板上任意眼珠长按约 0.3 秒震动浮起，直接拖到另一颗眼珠上即可重新排序（自动记入撤销/重做，并同步更新展示色卡与批量出图顺序）：\n  - 中心互换 + 边缘插队双判定：落到目标中心亮起「⇄ 互换」双环对调两者；偏左/右或上/下边缘亮起荧光「┃ / ━ 插队」光柱顺移插入，顶部悬浮胶囊实时播报当前动作\n  - 同组调款 / 跨组调区：同组内拖动调整款式先后（冲突时自动解除该组同色系锁定以确保所见即所得）；跨组拖动自动移动整个分组分区\n  - 放大自动平移 + 多页边缘悬停翻页：放大状态下贴近画布四边平滑自动平移；多页排版时贴近最左/最右边缘悬停 0.55 秒自动翻页，支持跨页互换与插队\n  - 零手势冲突：普通单指滑动画布、双指缩放、点选后轻拖单颗毫米微调全部 100% 保留\n• 【全四版工作台 1 键「排好」直达与顶部栏精调】在方案 A（极简画布优先）与方案 C（暗房精密仪）顶部栏「导出」左侧补回「排好」快捷按钮，并精调窄屏单行排布避免文字折行，四套方案全部 1 键直达一键排好",
-  "apkUrl": "https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.5/LumiIris-v2.1.5.apk",
-  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.5/LumiIris-v2.1.5.apk",
-  "sha256": "4c4b58e891c25c030fcbae17584628dd5670c2b724341faa4a3bd96e431a70ee",
+  "changelog": "璃瞳 LumiIris v2.1.6 测试版（iOS 相册级实时让位拖拽排序 + 单对/整款双开关重构）\n• 【彻底重构画板长按拖拽排序手感】解决 v2.1.5 高亮框跨行过大、中心/边缘易抖动以及松手整页大跳变的问题：\n  - iOS 桌面/相册级实时让位插队（默认）：长按任意眼珠 0.22 秒（放宽指腹微抖容差防误触）一吸就起，浮起胶囊清晰展示左右一整对眼珠；手指移到哪格，底下眼珠实时平滑让位展示最终效果，彻底告别盲猜与巨型跨行框\n  - 画布左上角双极简开关：无需进菜单，1 点切换「↳ 插队 / ⇄ 互换」与「单对 / 整款」\n  - 所见即所得锁格排布：「单对」模式只动你拖起的那一对/那一颗（互换时其余 73 对纹丝不动，插队时只顺移中间格）；「整款」模式将同款所有份数在固定网格内整体挪动或对调，绝不触发整页重算乱跳，同时自动同步色卡与批量出图顺序\n  - 保留放大边缘自动平移、多页左右边缘悬停翻页（支持跨页单对/整款插队与互换）、撤销/重做与自动工程保存",
+  "apkUrl": "https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.6/LumiIris-v2.1.6.apk",
+  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.6/LumiIris-v2.1.6.apk",
+  "sha256": "43e4b83e470c62469186d47e4d2d4922cec15822110c7e578516a6b8e80c521b",
   "fileSizeBytes": 25907034,
-  "publishedAt": "2026-12-14T00:18:00+08:00"
+  "publishedAt": "2026-12-14T01:57:00+08:00"
 }
