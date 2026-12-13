@@ -1,12 +1,12 @@
 {
-  "versionCode": 35,
-  "versionName": "2.1.2",
+  "versionCode": 36,
+  "versionName": "2.1.3",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "changelog": "璃瞳 LumiIris v2.1.2 测试版（软件内四版工作台布局实时切换 + PC 全功能 1:1 复刻）\n• 【新增软件内四版工作台布局一键切换】无需重启，在工作台左上角点「方案B▾」或进入「设置」页顶部即可随时切换对比四套完整布局（100% 保留原有功能与 4 套外观风格）：\n  1. 经典原版 (v2.1.0)：双行卡片素材条 + 悬浮参数/排好按钮\n  2. 方案 A · 极简画布优先：单行极简顶栏 + 单层 5 键统一工具坞，约 81% 超大 A4 画布\n  3. 方案 B · 轻量分舱工坊：单行圆形头像条 + 底部微控条与实时「快调」浮层（默认）\n  4. 方案 C · 暗房精密仪：等宽 DPI/颗数/CMYK 标尺 + 毫米刻度条 + 底部零弹窗精密控制台\n• 【PC 端核心功能 1:1 复刻】同心眼底垫片（全局/整组/单颗覆盖、柔和暗角阴影、眼柄定位线）、真 1:1 多图层 RGB/CMYK 8-bit PSD 导出、物理 DPI 自动还原 1:1 原寸、页边距对齐、安全间距守护\n• 【占比权重加减 + 眼珠分组 + 常驻眼珠库】支持单颗/整组 ±0.5× 占比权重动态排布、分组重命名/暂停/改大小，以及独立持久化的常驻眼珠库",
-  "apkUrl": "https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.2/LumiIris-v2.1.2.apk",
-  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.2/LumiIris-v2.1.2.apk",
-  "sha256": "1575022b2a0dd8fb734213d908fcf45553972d3d858dff3758c73a94f993d4a0",
-  "fileSizeBytes": 25726810,
-  "publishedAt": "2026-12-13T20:37:52+08:00"
+  "changelog": "璃瞳 LumiIris v2.1.3 测试版（完整 1:1 对齐 PC v1.3.6 全功能矩阵）\n• 【极速批量多尺寸出图】1:1 复刻 PC 批量导出规划器：内置 13 / 12 / 10 / 7+8 / 4+5 等常见规格，支持 7(+2)+8(-1) 快捷语法解析、自定义预设保存、单任务上下/左右分栏覆写与 PSD/PNG/PDF 一键批量连续导出\n• 【多组左右分栏 + 独立组权重 + 分区文字标签】支持多组左右/上下切分；组权重与单颗权重解耦乘算（支持 0.2×~5.0× 宽幅调节）；新增 6 方位分区文字标签（自动防重叠 + 毫米级 X/Y 微调），画布预览与导出的 PSD/PNG/PDF 完整同步\n• 【Photoshop 级缩放算法 + 2400 DPI 上限】内置 Keys 双三次锐化降采样 (a=-0.75) 与预乘透明防黑边钳制，导图边界更锐利无灰边；最高支持 2400 DPI 导出（配合内存守护防 OOM）\n• 【同色系自动归组 + 智能导出命名 + 内嵌 ICC 解析】基于外环虹膜指纹（避开中心瞳孔图案）一键同色系归组并连续排布；支持 {group}-{size}-{tag} 等占位符智能命名；自动提取 PNG/JPEG/PSD 内嵌 ICC 色彩配置并支持「导入默认 1:1 原图尺寸」开关\n• 【可移植 .lumiiris 工程包 + 自定义主题强调色】支持把工程与全部眼珠原图/ICC 打包导出为单个 .lumiiris 文件跨设备导入；设置页新增 6 套自定义主题强调色板（与现有 4 套 UI 风格与 4 套工作台布局完整叠加）",
+  "apkUrl": "https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.3/LumiIris-v2.1.3.apk",
+  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.3/LumiIris-v2.1.3.apk",
+  "sha256": "ad0a22c489e22f66b8c11dd0a2461be6ff9cc37ed824e4cfb2d600782a7c5841",
+  "fileSizeBytes": 25874266,
+  "publishedAt": "2026-12-13T23:50:00+08:00"
 }
