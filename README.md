@@ -4,35 +4,29 @@
 
 ## 当前最新测试版本
 
-- **版本号**：**`v2.1.3`**（`versionCode = 36`）
-- **构建包体**：`25,874,266` 字节（**`24.68 MB`**，R8 压缩与资源裁剪构建；签名证书与正式版一致，可直接覆盖升级安装）
-- **发布时间**：`2026-12-13`
-- **APK 校验（SHA-256）**：`ad0a22c489e22f66b8c11dd0a2461be6ff9cc37ed824e4cfb2d600782a7c5841`
+- **版本号**：**`v2.1.4`**（`versionCode = 37`）
+- **构建包体**：`25,907,034` 字节（**`24.71 MB`**，R8 压缩与资源裁剪构建；签名证书与正式版一致，可直接覆盖升级安装）
+- **发布时间**：`2026-12-14`
+- **APK 校验（SHA-256）**：`29ac59cc2b30e97eb6d50227b75d61039c855c192418d68949513ecb4f8652f4`
 - **直链下载**：
-  - GitHub Release 页面：[LumiIris v2.1.3 (测试版)](https://github.com/SuRanHF/lumiiris-test-releases/releases/tag/v2.1.3)
-  - GitHub 直链：[LumiIris-v2.1.3.apk](https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.3/LumiIris-v2.1.3.apk)
-  - 国内镜像加速直链：[ghfast.top 加速下载](https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.3/LumiIris-v2.1.3.apk)
+  - GitHub Release 页面：[LumiIris v2.1.4 (测试版)](https://github.com/SuRanHF/lumiiris-test-releases/releases/tag/v2.1.4)
+  - GitHub 直链：[LumiIris-v2.1.4.apk](https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.4/LumiIris-v2.1.4.apk)
+  - 国内镜像加速直链：[ghfast.top 加速下载](https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.4/LumiIris-v2.1.4.apk)
 
-## v2.1.3 测试版核心更新（完整 1:1 对齐 PC v1.3.6）
+## v2.1.4 测试版核心更新（画板长按拖拽互换/插队 + 全四版一键排好）
 
-1. **极速批量多尺寸出图（1:1 复刻 PC `QuickBatchExportPlanner`）**：
-   - 内置 `13 / 12 / 10 / 7+8 / 4+5` 常见规格，支持 `7(+2)+8(-1)` 快捷语法、多套自定义预设持久化、单任务上下/左右分栏覆写，一键连续批量导出 `PSD / PNG / PDF`。
-2. **多组左右分栏 + 独立组权重 + 6 方位分区文字标签**：
-   - 新增 `GroupSplitDirection.LEFT_RIGHT` 左右横向多组切分；组权重（`groupLayoutWeight`）与单颗权重解耦乘算，支持 `0.2×~5.0×` 宽幅权重。
-   - 新增 6 方位分区文字标签（自动防重叠 + 毫米级 X/Y 手动微调），实时同步显示在画布预览以及导出的 PNG / PDF / 多图层 PSD 中。
-3. **Photoshop 级双三次锐化缩放 + 2400 DPI 上限**：
-   - 移植 PC `PhotoshopResampler`（分离式 Keys 双三次锐化 `a=-0.75` 降采样 / `a=-0.5` 升采样 + 预乘 Alpha 防黑边局部极值钳制），边缘清晰无光晕暗边。
-   - 导出分辨率上限提升至 `2400 DPI`（带防 OOM 内存保护）。
-4. **外环虹膜同色系自动归组 + 智能导出命名 + 内嵌 ICC 解析**：
-   - 移植 PC `EyeColorFamilyMatcher`（12×12 外环虹膜指纹，避开中心瞳孔贴图干扰 + 完全连接并查集聚类），自动把同色系眼珠归组并连续排布。
-   - 移植 PC `ExportFileNameBuilder`（支持 `{group}-{size}-{tag}` / `{preset}` / `{dpi}` / `{date}` 等占位符模板与实时预览）。
-   - 自动提取 PNG `iCCP` / JPEG `APP2` / PSD `0x040F` 内嵌 ICC 色彩配置；设置页新增「导入默认使用 1:1 原图物理尺寸」开关。
-5. **可移植 `.lumiiris` 工程包 + 6 套自定义主题强调色板**：
-   - 支持一键打包导出/导入 `.lumiiris` ZIP 工程包（自包含 `project.json`、全部眼珠原图与 ICC 文件，跨设备无断链）。
-   - 设置页新增 6 套精选自定义强调色板，完整叠加兼容 4 套外观风格与 4 套工作台布局实时切换，100% 保留 2.5D 试戴室、50mm 真尺等全部安卓端独有能力。
+1. **画板长按拖拽快速调序（全 4 套工作台布局通用）**：
+   - **零冲突手势**：普通单指滑动=拖画布、双指=缩放、点选后轻拖=单颗坐标毫米微调、**长按任意眼珠 0.3 秒震动浮起=进入拖拽调序**（浮起缩略图在指尖上方 `54dp`，不遮挡视线）。
+   - **中心互换 + 边缘插队双判定**：落到目标眼珠中心显示高亮双环与 `⇄` 徽标（对调两者）；偏左/右或上/下边缘显示荧光插队光柱 `┃ / ━`（顺移插入），顶部悬浮胶囊实时显示动作提示，松手立即生效并同步记入撤销/重做、展示色卡与批量出图顺序。
+   - **同组调款式 / 跨组调分组分区**：同组内拖动调换该组内两款顺序（若与「同色系自动归组」冲突会自动解除该组色系锁定以确保所见即所得）；跨组拖动直接互换/插队整个分组分区。
+   - **放大自动平移 + 多页边缘悬停翻页**：画布放大时靠近屏幕边缘自动 60fps 平滑平移；多页排版时靠近最左/最右边缘悬停 `0.55s` 自动翻页并支持跨页互换/插队。
+2. **全四套工作台布局 1 键「排好」直达**：
+   - 在 **方案 A（极简画布优先）** 与 **方案 C（暗房精密仪）** 顶部栏「导出」左侧补回「排好」按钮，连同经典原版与方案 B，四套方案全部支持 1 键一键排好。
+3. **包含全部 `v2.1.3` PC `v1.3.6` 1:1 功能对齐能力**：
+   - 极速批量多尺寸出图、多组左右分栏、独立组权重、6 方位分区文字标签、Photoshop 双三次锐化缩放、2400 DPI 上限、外环虹膜同色系自动归组、智能导出命名、内嵌 ICC 解析、可移植 `.lumiiris` 工程包与 6 套自定义强调色板。
 
 ## App 内直连测试更新方法
 
 1. 打开手机上的 **璃瞳 (LumiIris Studio)** → 进入底部 **「设置」**（旧版名为「风格与推送」）页
 2. 切换到 **「测试版通道」** 或填入 `https://github.com/SuRanHF/lumiiris-test-releases`
-3. 点击 **保存配置** → 点击 **立即检查更新**，即可直接下载安装 `v2.1.3` 测试版 APK
+3. 点击 **保存配置** → 点击 **立即检查更新**，即可直接下载安装 `v2.1.4` 测试版 APK
