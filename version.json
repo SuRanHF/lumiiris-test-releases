@@ -1,12 +1,12 @@
 {
-  "versionCode": 39,
-  "versionName": "2.1.6",
+  "versionCode": 40,
+  "versionName": "2.1.7",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "changelog": "璃瞳 LumiIris v2.1.6 测试版（iOS 相册级实时让位拖拽排序 + 单对/整款双开关重构）\n• 【彻底重构画板长按拖拽排序手感】解决 v2.1.5 高亮框跨行过大、中心/边缘易抖动以及松手整页大跳变的问题：\n  - iOS 桌面/相册级实时让位插队（默认）：长按任意眼珠 0.22 秒（放宽指腹微抖容差防误触）一吸就起，浮起胶囊清晰展示左右一整对眼珠；手指移到哪格，底下眼珠实时平滑让位展示最终效果，彻底告别盲猜与巨型跨行框\n  - 画布左上角双极简开关：无需进菜单，1 点切换「↳ 插队 / ⇄ 互换」与「单对 / 整款」\n  - 所见即所得锁格排布：「单对」模式只动你拖起的那一对/那一颗（互换时其余 73 对纹丝不动，插队时只顺移中间格）；「整款」模式将同款所有份数在固定网格内整体挪动或对调，绝不触发整页重算乱跳，同时自动同步色卡与批量出图顺序\n  - 保留放大边缘自动平移、多页左右边缘悬停翻页（支持跨页单对/整款插队与互换）、撤销/重做与自动工程保存",
-  "apkUrl": "https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.6/LumiIris-v2.1.6.apk",
-  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.6/LumiIris-v2.1.6.apk",
-  "sha256": "43e4b83e470c62469186d47e4d2d4922cec15822110c7e578516a6b8e80c521b",
-  "fileSizeBytes": 25907034,
-  "publishedAt": "2026-12-14T01:57:00+08:00"
+  "changelog": "璃瞳 LumiIris v2.1.7 测试版（新增 1 2 3 4 编号快速调序板 + 彻底修复整款拖拽劈裂问题）\n• 【新增 1 2 3 4 编号快速调序板】点击画布左上角「123序」或分组面板「123 调序」即可直达 4 列缩略图编号面板（支持「按分组」与「按全部款式」切换）：\n  - 点选互换（默认）：点一下 1、再点一下 3，瞬间变成 3 2 1 4，零拖拽难度\n  - 点选插队：先点目标卡片再点落点，顺移插队\n  - 依次点排：按你想要的新顺序依次点 3 → 2 → 1 → 4，卡片实时打上「新1 / 新2 / 新3 / 新4」角标，1 秒重排整批\n  - 配备置顶、前移/后移、一键反转与重置，确认后立刻按新序整齐重排 A4 画布、色卡与批量出图（支持撤销/重做）\n• 【彻底修复画布「整款」拖拽两大 Bug】\n  - 修复「整款 + 插队」拖到目标款上时把目标款从中间劈成两半的 Bug（现在向后拖自动落目标整款之后，向前拖自动落目标整款之前，绝不劈裂）\n  - 整款实时预览现已高亮全部落位虚线框，并在浮起胶囊右上角显示 ×2 / ×3 份数徽标",
+  "apkUrl": "https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.7/LumiIris-v2.1.7.apk",
+  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.7/LumiIris-v2.1.7.apk",
+  "sha256": "4dda7d8fdda74be68768c44a2ca6eb0c4d9095b4e1f6dc5dacd28f56ca763c95",
+  "fileSizeBytes": 25939802,
+  "publishedAt": "2026-12-14T02:06:00+08:00"
 }
