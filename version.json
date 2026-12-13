@@ -1,12 +1,12 @@
 {
-  "versionCode": 32,
-  "versionName": "2.0.12",
+  "versionCode": 34,
+  "versionName": "2.1.1",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "changelog": "璃瞳 LumiIris v2.0.12 测试版（R8 瘦身重构预览）\n• 【PNG 多图自动拆分与配对重构】新增外围洪水填充保护眼球内部白高光不被拆裂、严控边缘零星碎块误并、清理离群大小差异并补全漏配眼珠；多图弹窗补充未自动配对数量提示\n• 【安装包大幅瘦身 78.7%】启用 R8 代码压缩与资源裁剪、剔除未使用的图标库及 x86 模拟器架构，安装包从 114.1 MB 降至 24.27 MB（与 v2.0.11 签名完全一致，可直接覆盖升级测试）\n• 【排版效率全面增强】新增顶部 20 步撤销/重做、多页整套一键批量导出 PNG 到相册、50mm 实寸防缩印打印校验尺，以及衍生弹窗「同款多尺寸」快速混排\n• 【国内更新加速与空间管理】GitHub 更新通道优先走 jsDelivr CDN 并保留多级回退；App 启动自动清理过期旧缓存；设置页新增空间占用分类统计、一键清缓存及已保存工程重命名/删除",
-  "apkUrl": "https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.0.12/LumiIris-v2.0.12.apk",
-  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.0.12/LumiIris-v2.0.12.apk",
-  "sha256": "9381d40e37941ca1a4f05f726060100eb1c08e41ff0e61222d5e077b8b769423",
-  "fileSizeBytes": 25448282,
-  "publishedAt": "2026-12-06T01:12:00+08:00"
+  "changelog": "璃瞳 LumiIris v2.1.1 测试版（UI 精简重构 + PC 端全功能 1:1 复刻）\n• 【工作台 UI 零功能丢失瘦身重构】手机端顶部收拢为单行「+导入 / 眼珠库 / 分组(N)▾ / 圆形眼珠头像」，画布可见高度显著增大；新增底部「快调」实时悬浮条（间距 / 同心眼底 / RGB-CMYK / 单对铺满边调边看），完整 3 页「参数」面板、全部分组与单颗功能及 4 套 UI 风格 100% 保留\n• 【PC 端核心功能 1:1 复刻】新增同心眼底垫片（全局/整组/单颗覆盖、外缘柔和暗角阴影、眼柄定位参考线）、1:1 多图层真 RGB/CMYK 8-bit PSD 导出、PNG/JPEG/PSD 物理 DPI 自动识别与 1:1 原图尺寸一键还原、页边距居中/靠边对齐、安全间距守护（防压边防重叠）\n• 【眼珠占比权重加减】单颗眼珠与整组均支持 ±0.5× 占比权重（0.5× ~ 5×），铺满混排模式下自动按权重动态增加指定眼珠的排布占比\n• 【眼珠分组与常驻眼珠库】每次导入自动归为独立分组，支持重命名、整组暂停/恢复、整组改大小、整组眼底设置与一键收藏到常驻眼珠库；常驻眼珠库独立持久化，以后直接顺手调入无需反复导入 PSD/PNG",
+  "apkUrl": "https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.1/LumiIris-v2.1.1.apk",
+  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-test-releases/releases/download/v2.1.1/LumiIris-v2.1.1.apk",
+  "sha256": "1f08a867131f9d61548bac07ebec7fdc03c1672a21656921b30fc59e3e3befd5",
+  "fileSizeBytes": 25644886,
+  "publishedAt": "2026-12-13T20:09:11+08:00"
 }
